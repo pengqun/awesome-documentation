@@ -404,6 +404,7 @@ from project plans, to specs and process documentation.
 - [Kapa.ai](https://kapa.ai/) - Generate an LLM-powered chatbot that answers developer questions automatically and helps you find gaps in your docs.
 - [Biel.ai](https://biel.ai/) - An AI assistant for technical documentation that answers user questions with source-cited responses, on your docs site, in Slack and Teams, or in AI tools via MCP.
 - [Notula](https://notula.org) - WYSIWYG editor for the Markdown documentation in a Git repository, with comment threads committed beside the documents.
+- [specgit](https://specgit.com) - Live collaborative visual editor for Markdown documents, Obsidian Canvas boards, and Obsidian vaults in GitHub, mapping saves, inline comments, and publishes to commits, pull request review threads, and merges.
 
 ## More Topics
 
