@@ -425,6 +425,7 @@ from project plans, to specs and process documentation.
 - Converters
   - [Pandoc](https://pandoc.org/) - A universal document converter, which can convert files from one markup format into another.
   - [Mammoth](https://github.com/mwilliamson/mammoth.js) ![GitHub Repo stars](https://img.shields.io/github/stars/mwilliamson/mammoth.js) - Convert Word documents (.docx files) to HTML.
+  - [Kunavo ChatGPT Export to Markdown](https://kunavo.com/tools/chatgpt-export-to-markdown) - Free browser-local conversion of ChatGPT conversation JSON to Markdown with conversation and branch selection.
 - [Markdown](https://www.wikiwand.com/en/Markdown) - A lightweight markup language for creating formatted text using a plain-text editor.
   - [MarkText](https://github.com/marktext/marktext) ![GitHub Repo stars](https://img.shields.io/github/stars/marktext/marktext) - A simple and elegant markdown editor, available for Linux, macOS and Windows.
   - [Glow](https://github.com/charmbracelet/glow) ![GitHub Repo stars](https://img.shields.io/github/stars/charmbracelet/glow) - A terminal based markdown reader, which can be used to read documentation directly on the command line.
