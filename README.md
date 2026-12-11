@@ -351,7 +351,6 @@ README files are a staple of any code project. They provide the first introducti
 - [Text to Confluence](https://www.texttoconfluence.com/) - Free browser-based editor that converts Markdown or plain text into rich text for pasting into Confluence.
 - [readmefit](https://github.com/engincanklmci/readmefit) ![GitHub Repo stars](https://img.shields.io/github/stars/engincanklmci/readmefit) - Scores a README out of 100 with ten weighted checks and ranks the fixes; one file, no dependencies, runs offline. Built with AI assistance.
 
-
 ### Diagramming
 
 One diagram is usually worth more than a thousand words.
