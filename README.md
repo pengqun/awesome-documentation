@@ -404,6 +404,7 @@ from project plans, to specs and process documentation.
 - [Kapa.ai](https://kapa.ai/) - Generate an LLM-powered chatbot that answers developer questions automatically and helps you find gaps in your docs.
 - [Biel.ai](https://biel.ai/) - An AI assistant for technical documentation that answers user questions with source-cited responses, on your docs site, in Slack and Teams, or in AI tools via MCP.
 - [Notula](https://notula.org) - WYSIWYG editor for the Markdown documentation in a Git repository, with comment threads committed beside the documents.
+- [Codexum](https://codexum.ai/?utm_source=github&utm_medium=referral&utm_campaign=awesome-documentation) - Team wiki and knowledge base with live co-editing, version history and search by meaning; publish any space as a docs site or help center, and let AI tools read it over MCP.
 
 ## More Topics
 
