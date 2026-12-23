@@ -486,6 +486,7 @@ from project plans, to specs and process documentation.
 - [WebAIM](https://webaim.org/) - Web accessibility in mind.
 - [Pa11y](https://github.com/pa11y/pa11y) ![GitHub Repo stars](https://img.shields.io/github/stars/pa11y/pa11y) - Runs accessibility tests on your doc pages via the command line or Node.js.
 - [Create accessible documents | UW Madison](https://it.wisc.edu/learn/make-it-accessible/create-accessible-documents/) - Follow these basic steps to increase the accessibility of your Word, HTML, PowerPoint and PDF documents.
+- [Site Access Check](https://siteaccesscheck.com/en) - Free WCAG 2.2 scan of a public page (axe-core in headless Chrome, no account), with issues grouped by severity, plus a free accessibility statement generator.
 
 ### SEO
 
