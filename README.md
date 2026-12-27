@@ -335,6 +335,7 @@ README files are a staple of any code project. They provide the first introducti
 - [GitBook AI](https://www.gitbook.com/solutions/ai) - A built-in AI assistant that helps teams quickly draft, refine, and enhance product documentation with smart, context-aware suggestions.
 - [CodeAlmanac](https://github.com/AlmanacCode/codealmanac) ![GitHub Repo stars](https://img.shields.io/github/stars/AlmanacCode/codealmanac) - Self-updating repository wiki for AI coding agents that tracks project conversations and context locally in the repo.
 - [notabene](https://github.com/z29k/notabene) ![GitHub Repo stars](https://img.shields.io/github/stars/z29k/notabene) - Renders a repo's Markdown/MDX as a navigable site with anchored comments that an AI agent applies back to the source files.
+- [ClickHouse Loom](https://github.com/ClickHouse/loom) ![GitHub Repo stars](https://img.shields.io/github/stars/ClickHouse/loom) - Self-hosted server that links internal docs, runbooks and specs to the code they describe, marks a section stale when a commit changes that code, and serves the docs to coding agents over MCP.
 
 ### Checker & Formatter
 

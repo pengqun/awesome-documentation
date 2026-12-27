@@ -332,6 +332,7 @@ API 是软件世界的通用语言，需要进行良好的文档化。
 - [GitBook AI](https://www.gitbook.com/solutions/ai) - GitBook 内置的 AI 助手，根据上下文提供写作建议。
 - [CodeAlmanac](https://github.com/AlmanacCode/codealmanac) ![GitHub Repo stars](https://img.shields.io/github/stars/AlmanacCode/codealmanac) - 面向 AI 编程 Agent 的自更新仓库 Wiki，在仓库本地记录项目对话与上下文。
 - [notabene](https://github.com/z29k/notabene) ![GitHub Repo stars](https://img.shields.io/github/stars/z29k/notabene) - 将仓库中的 Markdown/MDX 渲染为可浏览的站点，支持锚定评论，并由 AI Agent 将评论修改回写到源文件。
+- [ClickHouse Loom](https://github.com/ClickHouse/loom) ![GitHub Repo stars](https://img.shields.io/github/stars/ClickHouse/loom) - 自托管服务器，将内部文档、运行手册和规格说明链接到它们描述的代码；提交改动相关代码时标记过期章节，并通过 MCP 向编程 Agent 提供这些文档。
 
 ### 检查与格式化
 
