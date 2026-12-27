@@ -349,6 +349,7 @@ README files are a staple of any code project. They provide the first introducti
 - [CasePolice](https://github.com/antfu/case-police) ![GitHub Repo stars](https://img.shields.io/github/stars/antfu/case-police) - Scan all your source files and fix the cases of known names.
 - [Tables Generator](https://www.tablesgenerator.com/) - Generate tables in HTML, Markdown, Latex, MediaWiki, etc.
 - [Text to Confluence](https://www.texttoconfluence.com/) - Free browser-based editor that converts Markdown or plain text into rich text for pasting into Confluence.
+- [Readme Replay](https://github.com/jsksjosk199-lang/readme-replay) ![GitHub Repo stars](https://img.shields.io/github/stars/jsksjosk199-lang/readme-replay) - Compares command arguments in translated READMEs and checks the output of reviewed examples at two Git commits.
 
 ### Diagramming
 
