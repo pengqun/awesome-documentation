@@ -363,6 +363,7 @@ One diagram is usually worth more than a thousand words.
 - [Lucidchart](https://www.lucidchart.com/) - Generate visuals automatically with AI and data imports, or build your own using intuitive diagramming tools.
 - [OmniGraffle](https://www.omnigroup.com/omnigraffle/) - A Mac-only diagramming tool that offers a wide range of features for creating diagrams.
 - [(Chinese) Architecture Diagramming: Tools and Methodologies](https://developer.aliyun.com/article/774446) - It discusses the benefits of using diagrams in architecture document, and highlights some standards and best practices.
+- [Mermaid Studio for VS Code](https://github.com/NeuramanceHQ/vscode-mermaid-studio) ![GitHub Repo stars](https://img.shields.io/github/stars/NeuramanceHQ/vscode-mermaid-studio) - Zero-dependency, offline Mermaid diagram preview, syntax validator, and deterministic SVG/HTML exporter for VS Code and OpenVSX.
 
 ### Multimedia
 
