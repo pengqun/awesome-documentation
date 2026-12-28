@@ -150,6 +150,7 @@ API 是软件世界的通用语言，需要进行良好的文档化。
 - [OpenAPI Generator](https://github.com/OpenAPITools/openapi-generator) ![GitHub Repo stars](https://img.shields.io/github/stars/OpenAPITools/openapi-generator) - 给定 OpenAPI 规范 (v2, v3)，自动生成 API 客户端库 (SDK 生成)、服务器存根、文档和配置。
 - [GitBook](https://github.com/GitbookIO/gitbook) ![GitHub Repo stars](https://img.shields.io/github/stars/GitbookIO/gitbook) - 一个现代平台，用于从 OpenAPI 定义创建和管理交互式 API 文档。
 - [xyd](https://xyd.dev/docs/guides/openapi) - 更轻松地从 OpenAPI 定义生成可扩展的 API 文档。
+- [OpenAPI Security CI Gate](https://github.com/NeuramanceHQ/openapi-security-ci-gate) ![GitHub Repo stars](https://img.shields.io/github/stars/NeuramanceHQ/openapi-security-ci-gate) - 零依赖的 OpenAPI 3.x 与 Swagger 2.0 OWASP API 安全检查器及 SARIF 2.1.0 CI 门禁，内置零导入 Wasm64 形式化内核。
 
 #### GraphQL
 
