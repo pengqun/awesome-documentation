@@ -363,7 +363,7 @@ One diagram is usually worth more than a thousand words.
 - [Lucidchart](https://www.lucidchart.com/) - Generate visuals automatically with AI and data imports, or build your own using intuitive diagramming tools.
 - [OmniGraffle](https://www.omnigroup.com/omnigraffle/) - A Mac-only diagramming tool that offers a wide range of features for creating diagrams.
 - [(Chinese) Architecture Diagramming: Tools and Methodologies](https://developer.aliyun.com/article/774446) - It discusses the benefits of using diagrams in architecture document, and highlights some standards and best practices.
-- [SVG Diagram](https://github.com/tonyzedginidze/svgdiagram) ![GitHub Repo stars](https://img.shields.io/github/stars/tonyzedginidze/svgdiagram) (Open Source) - 1,073 editable SVG diagram templates in 15 languages with a free no-login browser editor, local CLI, stdio MCP server, and JS SDK.
+- [SVG Diagram](https://github.com/tonyzedginidze/svgdiagram) ![GitHub Repo stars](https://img.shields.io/github/stars/tonyzedginidze/svgdiagram) - Open-source collection of 1,073 editable SVG diagram templates in 15 languages with a free no-login browser editor, local CLI, stdio MCP server, and JS SDK.
 
 ### Multimedia
 
