@@ -357,6 +357,7 @@ API 是软件世界的通用语言，需要进行良好的文档化。
 - [Lucidchart](https://www.lucidchart.com/) - 通过 AI 和数据导入自动生成可视化图表，也可手动绘制。
 - [OmniGraffle](https://www.omnigroup.com/omnigraffle/) - Mac 平台上功能丰富的绘图工具。
 - [架构制图：工具与方法论](https://developer.aliyun.com/article/774446) - 讨论了在架构文档中使用图表的好处，并强调了一些标准和最佳实践。
+- [Mermaid Studio for VS Code](https://github.com/NeuramanceHQ/vscode-mermaid-studio) ![GitHub Repo stars](https://img.shields.io/github/stars/NeuramanceHQ/vscode-mermaid-studio) - 面向 VS Code 与 OpenVSX 的零依赖离线 Mermaid 图表预览、语法校验与确定性 SVG/HTML 导出扩展。
 
 ### 多媒体
 
