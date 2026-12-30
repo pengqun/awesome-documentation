@@ -350,6 +350,7 @@ README files are a staple of any code project. They provide the first introducti
 - [CasePolice](https://github.com/antfu/case-police) ![GitHub Repo stars](https://img.shields.io/github/stars/antfu/case-police) - Scan all your source files and fix the cases of known names.
 - [Tables Generator](https://www.tablesgenerator.com/) - Generate tables in HTML, Markdown, Latex, MediaWiki, etc.
 - [Text to Confluence](https://www.texttoconfluence.com/) - Free browser-based editor that converts Markdown or plain text into rich text for pasting into Confluence.
+- [readability-lint-action](https://github.com/blureshot/readability-lint-action) ![GitHub Repo stars](https://img.shields.io/github/stars/blureshot/readability-lint-action) - GitHub Action that checks Flesch Reading Ease, grade level and sentence length in English Markdown and plain text.
 
 ### Diagramming
 
