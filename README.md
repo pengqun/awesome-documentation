@@ -364,6 +364,7 @@ One diagram is usually worth more than a thousand words.
 - [OmniGraffle](https://www.omnigroup.com/omnigraffle/) - A Mac-only diagramming tool that offers a wide range of features for creating diagrams.
 - [(Chinese) Architecture Diagramming: Tools and Methodologies](https://developer.aliyun.com/article/774446) - It discusses the benefits of using diagrams in architecture document, and highlights some standards and best practices.
 - [SVG Diagram](https://github.com/tonyzedginidze/svgdiagram) ![GitHub Repo stars](https://img.shields.io/github/stars/tonyzedginidze/svgdiagram) - Open-source collection of 1,073 editable SVG diagram templates in 15 languages with a free no-login browser editor, local CLI, stdio MCP server, and JS SDK.
+- [DESIGN:OS Code2Flow](https://github.com/jangtrinh/design-os-code2flow) - Free local CLI that maps the screens and transitions of a Next.js, React Router, or static HTML project into a user-flow diagram.
 
 ### Multimedia
 
