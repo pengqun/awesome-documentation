@@ -336,6 +336,7 @@ README files are a staple of any code project. They provide the first introducti
 - [CodeAlmanac](https://github.com/AlmanacCode/codealmanac) ![GitHub Repo stars](https://img.shields.io/github/stars/AlmanacCode/codealmanac) - Self-updating repository wiki for AI coding agents that tracks project conversations and context locally in the repo.
 - [notabene](https://github.com/z29k/notabene) ![GitHub Repo stars](https://img.shields.io/github/stars/z29k/notabene) - Renders a repo's Markdown/MDX as a navigable site with anchored comments that an AI agent applies back to the source files.
 - [ClickHouse Loom](https://github.com/ClickHouse/loom) ![GitHub Repo stars](https://img.shields.io/github/stars/ClickHouse/loom) - Self-hosted server that links internal docs, runbooks and specs to the code they describe, marks a section stale when a commit changes that code, and serves the docs to coding agents over MCP.
+- [RepoLens](https://github.com/CHAPIBUNNY/repolens) ![GitHub Repo stars](https://img.shields.io/github/stars/CHAPIBUNNY/repolens) - Scans a repository and generates architecture docs (overview, modules, API surface, routes, dependency graph) on every push, published to Markdown, GitHub Wiki, Notion, Confluence or Obsidian. Detection is deterministic with optional AI summaries; ships as a CLI, GitHub Action, MCP server and VS Code extension.
 
 ### Checker & Formatter
 
